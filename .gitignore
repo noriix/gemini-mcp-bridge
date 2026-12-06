@@ -1,0 +1,15 @@
+# Local secrets and host-specific directory whitelist (NEVER commit)
+secrets.ps1
+roots.txt
+
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

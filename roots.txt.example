@@ -1,0 +1,9 @@
+# Whitelist of directories Gemini may access (mounted as /workspace in container_run).
+# Copy this file to roots.txt and edit paths, or run:
+#   .\add-root.ps1 -Alias project -Path "C:\Projects\my-project"
+#
+# Format: alias = absolute path  (# = comment, blank lines ignored)
+# The first entry is used as the default root.
+
+# project = C:\Projects\my-project
+# kernels = D:\Work\cuda-kernels
